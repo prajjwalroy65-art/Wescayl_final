@@ -273,7 +273,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         /* Range */
         .range-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius-card); overflow: hidden; }
-        .range-card { background: rgba(9, 22, 40, 0.92); padding: 32px 28px; }
+        .range-card { background: rgba(9, 22, 40, 0.92); padding: 0 28px 32px; }
+        .range-img { display: block; width: calc(100% + 56px); height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 0 -28px 24px; }
+
+        /* Photography */
+        .hero-image { display: block; width: 100%; height: auto; aspect-ratio: 1600 / 678; object-fit: cover; margin-top: 56px; border-radius: 10px; border: 1px solid var(--border); }
+        .split-img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); margin-bottom: 28px; }
+        @media (max-width: 600px) { .hero-image { aspect-ratio: 4 / 3; margin-top: 40px; } }
         .range-card h3 { font-family: var(--font-display); font-size: 22px; font-weight: 700; margin-bottom: 4px; }
         .range-cluster { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
         .range-card ul { list-style: none; }
@@ -520,6 +526,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <a href="https://wa.me/917838474267?text=Hi%20Wescayl%2C%20I%27d%20like%20a%20quote%20for%20sports%20goods." class="btn-outline" target="_blank" rel="noopener">WhatsApp the export desk</a>
             </div>
 
+            <img src="/sourcing/img/hero-range.jpg" alt="Warehouse racks stocked with cricket bats, footballs, hockey sticks, boxing gloves, dumbbells and badminton racquets" width="1600" height="678" class="hero-image" fetchpriority="high">
+
             <div class="hero-facts">
                 <div class="hero-fact">
                     <div class="hero-fact-label">Range</div>
@@ -577,6 +585,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <div class="range-grid">
                 <div class="range-card">
+                    <img src="/sourcing/img/cricket.jpg" alt="Two English willow cricket bats with red and white leather cricket balls" width="900" height="603" class="range-img" loading="lazy" decoding="async">
                     <h3>Cricket</h3>
                     <div class="range-cluster">Meerut · Jalandhar</div>
                     <ul>
@@ -587,6 +596,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </ul>
                 </div>
                 <div class="range-card">
+                    <img src="/sourcing/img/football.jpg" alt="Assorted machine-stitched footballs in classic and modern panel designs" width="900" height="603" class="range-img" loading="lazy" decoding="async">
                     <h3>Football &amp; inflatable balls</h3>
                     <div class="range-cluster">Jalandhar</div>
                     <ul>
@@ -597,6 +607,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </ul>
                 </div>
                 <div class="range-card">
+                    <img src="/sourcing/img/hockey.jpg" alt="Row of composite and wooden field hockey sticks" width="900" height="603" class="range-img" loading="lazy" decoding="async">
                     <h3>Field hockey</h3>
                     <div class="range-cluster">Jalandhar</div>
                     <ul>
@@ -607,6 +618,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </ul>
                 </div>
                 <div class="range-card">
+                    <img src="/sourcing/img/boxing.jpg" alt="Boxing gloves, focus pads, hand wraps, shin guards and a heavy punch bag" width="900" height="603" class="range-img" loading="lazy" decoding="async">
                     <h3>Boxing &amp; martial arts</h3>
                     <div class="range-cluster">Jalandhar</div>
                     <ul>
@@ -617,6 +629,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </ul>
                 </div>
                 <div class="range-card">
+                    <img src="/sourcing/img/fitness.jpg" alt="Bumper plates, hex dumbbells, kettlebells, battle rope and gym floor tiles" width="900" height="603" class="range-img" loading="lazy" decoding="async">
                     <h3>Fitness &amp; gym</h3>
                     <div class="range-cluster">Meerut · Ludhiana</div>
                     <ul>
@@ -627,6 +640,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     </ul>
                 </div>
                 <div class="range-card">
+                    <img src="/sourcing/img/rackets.jpg" alt="Tennis and badminton racquets, shuttlecocks, pickleball and padel paddles" width="900" height="603" class="range-img" loading="lazy" decoding="async">
                     <h3>Racket sports</h3>
                     <div class="range-cluster">Meerut · Delhi NCR</div>
                     <ul>
@@ -685,6 +699,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <div class="split">
                 <div>
+                    <img src="/sourcing/img/inspection.jpg" alt="Quality inspector checking football inflation pressure with a gauge" width="1100" height="614" class="split-img" loading="lazy" decoding="async">
                     <h3>What we inspect</h3>
                     <ul class="check-list">
                         <li>Dimensions, weights and sizing against the approved sample</li>
@@ -696,6 +711,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <p class="callout">Need an independent check? We arrange third-party inspection and lab testing with accredited agencies on request, at cost. Testing is available for standards such as EN 71, ASTM F963 and REACH where your market requires it.</p>
                 </div>
                 <div>
+                    <img src="/sourcing/img/private-label.jpg" alt="Unbranded sports goods with blank retail packaging ready for private-label branding" width="1100" height="614" class="split-img" loading="lazy" decoding="async">
                     <h3>Private label &amp; OEM</h3>
                     <p>Most of the range can be produced under your brand. Tell us what your shelf, catalogue or marketplace listing needs, and we build it into the spec.</p>
                     <ul class="check-list">
@@ -784,15 +800,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 </div>
             </div>
 
-            <div style="margin-top:64px">
+            <div class="split" style="margin-top:64px;align-items:center">
+                <div>
                 <h3 style="font-family:var(--font-display);font-size:22px;font-weight:700;margin-bottom:16px">Documents with every shipment</h3>
-                <ul class="check-list" style="max-width:680px">
+                <ul class="check-list">
                     <li>Commercial invoice and packing list, issued by Wescayl as exporter</li>
                     <li>Bill of lading or air waybill</li>
                     <li>Certificate of origin, including preferential origin where a trade agreement applies</li>
                     <li>Pre-shipment inspection report with photos</li>
                     <li>Test reports and compliance declarations where your market requires them</li>
                 </ul>
+                </div>
+                <img src="/sourcing/img/shipping.jpg" alt="Palletised export cartons being loaded into a shipping container" width="1100" height="738" class="split-img" style="aspect-ratio:3/2;margin-bottom:0" loading="lazy" decoding="async">
             </div>
         </div>
     </section>
