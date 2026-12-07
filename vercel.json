@@ -1,5 +1,8 @@
 {
   "rewrites": [
     { "source": "/get-started", "destination": "/index.html" }
+  ],
+  "redirects": [
+    { "source": "/sourcing", "destination": "/sourcing/sports-goods", "permanent": false }
   ]
 }
